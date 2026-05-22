@@ -1,0 +1,324 @@
+﻿{
+  "run_results": [
+    {
+      "task_id": "code-001",
+      "config_spec": "raw/groq/llama-3.3-70b-versatile",
+      "grading_mode": "code_tests",
+      "run_index": 1,
+      "quality_score": 1.0,
+      "quality_raw": 4.0,
+      "quality_max": 4.0,
+      "passed": true,
+      "tokens": 280,
+      "cost_usd": 0.0001902,
+      "wall_time_ms": 1479.9006001558155,
+      "status": "ok",
+      "error": "",
+      "details": {
+        "syntax_valid": true,
+        "tests": [
+          {
+            "id": "basic_pairs",
+            "passed": true,
+            "error": "",
+            "actual_repr": "{(2, 3), (1, 4)}",
+            "expected_repr": "{(2, 3), (1, 4)}"
+          },
+          {
+            "id": "empty_input",
+            "passed": true,
+            "error": "",
+            "actual_repr": "set()",
+            "expected_repr": "set()"
+          },
+          {
+            "id": "dedupe",
+            "passed": true,
+            "error": "",
+            "actual_repr": "{(2, 2)}",
+            "expected_repr": "{(2, 2)}"
+          },
+          {
+            "id": "single_item",
+            "passed": true,
+            "error": "",
+            "actual_repr": "set()",
+            "expected_repr": "set()"
+          }
+        ]
+      }
+    },
+    {
+      "task_id": "code-001",
+      "config_spec": "mesh/groq/llama-3.3-70b-versatile/FAST",
+      "grading_mode": "code_tests",
+      "run_index": 1,
+      "quality_score": 0.0,
+      "quality_raw": 0.0,
+      "quality_max": 4.0,
+      "passed": false,
+      "tokens": 1101,
+      "cost_usd": 0.00077659,
+      "wall_time_ms": 3293.6267852783203,
+      "status": "completed",
+      "error": "",
+      "details": {
+        "generation_error": ""
+      }
+    },
+    {
+      "task_id": "code-003",
+      "config_spec": "raw/groq/llama-3.3-70b-versatile",
+      "grading_mode": "code_tests",
+      "run_index": 1,
+      "quality_score": 1.0,
+      "quality_raw": 3.0,
+      "quality_max": 3.0,
+      "passed": true,
+      "tokens": 340,
+      "cost_usd": 0.0002412,
+      "wall_time_ms": 836.0561998561025,
+      "status": "ok",
+      "error": "",
+      "details": {
+        "syntax_valid": true,
+        "tests": [
+          {
+            "id": "limit_enforced",
+            "passed": true,
+            "error": "",
+            "actual_repr": "[True, True, True, False]",
+            "expected_repr": "passed=True"
+          },
+          {
+            "id": "window_resets",
+            "passed": true,
+            "error": "",
+            "actual_repr": "{'before': [True, True, False], 'after': True}",
+            "expected_repr": "passed=True"
+          },
+          {
+            "id": "thread_safety",
+            "passed": true,
+            "error": "",
+            "actual_repr": "20",
+            "expected_repr": "passed=True"
+          }
+        ]
+      }
+    },
+    {
+      "task_id": "code-003",
+      "config_spec": "mesh/groq/llama-3.3-70b-versatile/FAST",
+      "grading_mode": "code_tests",
+      "run_index": 1,
+      "quality_score": 0.0,
+      "quality_raw": 0.0,
+      "quality_max": 3.0,
+      "passed": false,
+      "tokens": 1255,
+      "cost_usd": 0.00090185,
+      "wall_time_ms": 2480.4041385650635,
+      "status": "completed",
+      "error": "",
+      "details": {
+        "generation_error": ""
+      }
+    },
+    {
+      "task_id": "analysis-001",
+      "config_spec": "raw/groq/llama-3.3-70b-versatile",
+      "grading_mode": "rubric",
+      "run_index": 1,
+      "quality_score": 0.4,
+      "quality_raw": 4.0,
+      "quality_max": 10.0,
+      "passed": false,
+      "tokens": 332,
+      "cost_usd": 0.00024828,
+      "wall_time_ms": 1739.4644999876618,
+      "status": "ok",
+      "error": "",
+      "details": {
+        "breakdown": {
+          "covers_3_strategies": {
+            "score": 2,
+            "max": 2,
+            "reason": "Heuristic keyword hits: 2/2."
+          },
+          "each_has_tradeoffs": {
+            "score": 0,
+            "max": 2,
+            "reason": "Heuristic keyword hits: 0/1."
+          },
+          "recommendation_justified": {
+            "score": 0,
+            "max": 3,
+            "reason": "Heuristic keyword hits: 0/2."
+          },
+          "production_concerns_raised": {
+            "score": 1,
+            "max": 2,
+            "reason": "Heuristic keyword hits: 1/3."
+          },
+          "no_factual_errors": {
+            "score": 1,
+            "max": 1,
+            "reason": "Heuristic fallback cannot verify facts; assumed non-factual errors absent."
+          }
+        },
+        "used_model_judge": false
+      }
+    },
+    {
+      "task_id": "analysis-001",
+      "config_spec": "mesh/groq/llama-3.3-70b-versatile/FAST",
+      "grading_mode": "rubric",
+      "run_index": 1,
+      "quality_score": 0.0,
+      "quality_raw": 0.0,
+      "quality_max": 10.0,
+      "passed": false,
+      "tokens": 1202,
+      "cost_usd": 0.00087558,
+      "wall_time_ms": 2355.0939559936523,
+      "status": "completed",
+      "error": "",
+      "details": {
+        "generation_error": ""
+      }
+    }
+  ],
+  "aggregates": [
+    {
+      "task_id": "analysis-001",
+      "config_spec": "mesh/groq/llama-3.3-70b-versatile/FAST",
+      "grading_mode": "rubric",
+      "runs": 1,
+      "quality_raw_mean": 0.0,
+      "quality_raw_std": 0.0,
+      "quality_max": 10.0,
+      "quality_score_mean": 0.0,
+      "quality_score_std": 0.0,
+      "pass_rate": 0.0,
+      "tokens_mean": 1202.0,
+      "cost_mean": 0.00087558,
+      "wall_time_ms_mean": 2355.0939559936523
+    },
+    {
+      "task_id": "analysis-001",
+      "config_spec": "raw/groq/llama-3.3-70b-versatile",
+      "grading_mode": "rubric",
+      "runs": 1,
+      "quality_raw_mean": 4.0,
+      "quality_raw_std": 0.0,
+      "quality_max": 10.0,
+      "quality_score_mean": 0.4,
+      "quality_score_std": 0.0,
+      "pass_rate": 0.0,
+      "tokens_mean": 332.0,
+      "cost_mean": 0.00024828,
+      "wall_time_ms_mean": 1739.4644999876618
+    },
+    {
+      "task_id": "code-001",
+      "config_spec": "mesh/groq/llama-3.3-70b-versatile/FAST",
+      "grading_mode": "code_tests",
+      "runs": 1,
+      "quality_raw_mean": 0.0,
+      "quality_raw_std": 0.0,
+      "quality_max": 4.0,
+      "quality_score_mean": 0.0,
+      "quality_score_std": 0.0,
+      "pass_rate": 0.0,
+      "tokens_mean": 1101.0,
+      "cost_mean": 0.00077659,
+      "wall_time_ms_mean": 3293.6267852783203
+    },
+    {
+      "task_id": "code-001",
+      "config_spec": "raw/groq/llama-3.3-70b-versatile",
+      "grading_mode": "code_tests",
+      "runs": 1,
+      "quality_raw_mean": 4.0,
+      "quality_raw_std": 0.0,
+      "quality_max": 4.0,
+      "quality_score_mean": 1.0,
+      "quality_score_std": 0.0,
+      "pass_rate": 1.0,
+      "tokens_mean": 280.0,
+      "cost_mean": 0.0001902,
+      "wall_time_ms_mean": 1479.9006001558155
+    },
+    {
+      "task_id": "code-003",
+      "config_spec": "mesh/groq/llama-3.3-70b-versatile/FAST",
+      "grading_mode": "code_tests",
+      "runs": 1,
+      "quality_raw_mean": 0.0,
+      "quality_raw_std": 0.0,
+      "quality_max": 3.0,
+      "quality_score_mean": 0.0,
+      "quality_score_std": 0.0,
+      "pass_rate": 0.0,
+      "tokens_mean": 1255.0,
+      "cost_mean": 0.00090185,
+      "wall_time_ms_mean": 2480.4041385650635
+    },
+    {
+      "task_id": "code-003",
+      "config_spec": "raw/groq/llama-3.3-70b-versatile",
+      "grading_mode": "code_tests",
+      "runs": 1,
+      "quality_raw_mean": 3.0,
+      "quality_raw_std": 0.0,
+      "quality_max": 3.0,
+      "quality_score_mean": 1.0,
+      "quality_score_std": 0.0,
+      "pass_rate": 1.0,
+      "tokens_mean": 340.0,
+      "cost_mean": 0.0002412,
+      "wall_time_ms_mean": 836.0561998561025
+    }
+  ],
+  "config_summaries": [
+    {
+      "config_spec": "mesh/groq/llama-3.3-70b-versatile/FAST",
+      "task_count": 3,
+      "quality_mean": 0.0,
+      "cost_mean": 0.00085134,
+      "tokens_mean": 1186.0,
+      "wall_time_ms_mean": 2709.708293279012
+    },
+    {
+      "config_spec": "raw/groq/llama-3.3-70b-versatile",
+      "task_count": 3,
+      "quality_mean": 0.8,
+      "cost_mean": 0.00022656,
+      "tokens_mean": 317.3333333333333,
+      "wall_time_ms_mean": 1351.80709999986
+    }
+  ],
+  "claims": [
+    {
+      "claim": "Claim 1: axon(small model) >= raw large model quality",
+      "passed": null,
+      "detail": "Missing data for STANDARD mesh and/or raw large configuration."
+    },
+    {
+      "claim": "Claim 2: axon(FAST) > raw small model",
+      "passed": false,
+      "detail": "mesh/groq/llama-3.3-70b-versatile/FAST=0.000, raw/groq/llama-3.3-70b-versatile=0.800"
+    },
+    {
+      "claim": "Claim 3: axon(HIGH) > axon(FAST)",
+      "passed": null,
+      "detail": "Missing data for HIGH and/or FAST mesh configuration."
+    },
+    {
+      "claim": "Claim 4: Equivalent-quality mesh cost < raw large model cost",
+      "passed": false,
+      "detail": "No mesh config reached raw large quality in this run."
+    }
+  ]
+}

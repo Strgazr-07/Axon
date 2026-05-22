@@ -1,0 +1,918 @@
+﻿{
+  "run_results": [
+    {
+      "task_id": "code-001",
+      "config_spec": "raw/ollama/qwen2.5:1.5b",
+      "grading_mode": "code_tests",
+      "run_index": 1,
+      "quality_score": 1.0,
+      "quality_raw": 4.0,
+      "quality_max": 4.0,
+      "passed": true,
+      "tokens": 221,
+      "cost_usd": 2.87e-05,
+      "wall_time_ms": 7693.848000140861,
+      "status": "ok",
+      "error": "",
+      "details": {
+        "syntax_valid": true,
+        "tests": [
+          {
+            "id": "basic_pairs",
+            "passed": true,
+            "error": "",
+            "actual_repr": "{(2, 3), (1, 4)}",
+            "expected_repr": "{(2, 3), (1, 4)}"
+          },
+          {
+            "id": "empty_input",
+            "passed": true,
+            "error": "",
+            "actual_repr": "set()",
+            "expected_repr": "set()"
+          },
+          {
+            "id": "dedupe",
+            "passed": true,
+            "error": "",
+            "actual_repr": "{(2, 2)}",
+            "expected_repr": "{(2, 2)}"
+          },
+          {
+            "id": "single_item",
+            "passed": true,
+            "error": "",
+            "actual_repr": "set()",
+            "expected_repr": "set()"
+          }
+        ]
+      }
+    },
+    {
+      "task_id": "code-001",
+      "config_spec": "mesh/ollama/qwen2.5:1.5b/FAST",
+      "grading_mode": "code_tests",
+      "run_index": 1,
+      "quality_score": 0.75,
+      "quality_raw": 3.0,
+      "quality_max": 4.0,
+      "passed": false,
+      "tokens": 997,
+      "cost_usd": 0.0001535,
+      "wall_time_ms": 12167.478561401367,
+      "status": "ok",
+      "error": "",
+      "details": {
+        "syntax_valid": true,
+        "tests": [
+          {
+            "id": "basic_pairs",
+            "passed": true,
+            "error": "",
+            "actual_repr": "{(2, 3), (1, 4)}",
+            "expected_repr": "{(2, 3), (1, 4)}"
+          },
+          {
+            "id": "empty_input",
+            "passed": true,
+            "error": "",
+            "actual_repr": "set()",
+            "expected_repr": "set()"
+          },
+          {
+            "id": "dedupe",
+            "passed": true,
+            "error": "",
+            "actual_repr": "{(2, 2)}",
+            "expected_repr": "{(2, 2)}"
+          },
+          {
+            "id": "single_item",
+            "passed": false,
+            "error": "",
+            "actual_repr": "{(1, 1)}",
+            "expected_repr": "set()"
+          }
+        ]
+      }
+    },
+    {
+      "task_id": "code-001",
+      "config_spec": "mesh/ollama/qwen2.5:1.5b/STANDARD",
+      "grading_mode": "code_tests",
+      "run_index": 1,
+      "quality_score": 0.75,
+      "quality_raw": 3.0,
+      "quality_max": 4.0,
+      "passed": false,
+      "tokens": 997,
+      "cost_usd": 0.0001535,
+      "wall_time_ms": 15329.140901565552,
+      "status": "ok",
+      "error": "",
+      "details": {
+        "syntax_valid": true,
+        "tests": [
+          {
+            "id": "basic_pairs",
+            "passed": true,
+            "error": "",
+            "actual_repr": "{(2, 3), (1, 4)}",
+            "expected_repr": "{(2, 3), (1, 4)}"
+          },
+          {
+            "id": "empty_input",
+            "passed": true,
+            "error": "",
+            "actual_repr": "set()",
+            "expected_repr": "set()"
+          },
+          {
+            "id": "dedupe",
+            "passed": true,
+            "error": "",
+            "actual_repr": "{(2, 2)}",
+            "expected_repr": "{(2, 2)}"
+          },
+          {
+            "id": "single_item",
+            "passed": false,
+            "error": "",
+            "actual_repr": "{(1, 1)}",
+            "expected_repr": "set()"
+          }
+        ]
+      }
+    },
+    {
+      "task_id": "code-002",
+      "config_spec": "raw/ollama/qwen2.5:1.5b",
+      "grading_mode": "code_tests",
+      "run_index": 1,
+      "quality_score": 0.0,
+      "quality_raw": 0.0,
+      "quality_max": 2.0,
+      "passed": false,
+      "tokens": 226,
+      "cost_usd": 3.15e-05,
+      "wall_time_ms": 3919.4296000059694,
+      "status": "ok",
+      "error": "",
+      "details": {
+        "syntax_valid": true,
+        "tests": [
+          {
+            "id": "with_block_prints_ms",
+            "passed": false,
+            "error": "Traceback (most recent call last):\n  File \"C:\\Users\\spshr\\OneDrive\\Desktop\\MindAgent\\axon\\benchmark\\grading.py\", line 131, in _execute\n    exec(test.snippet, namespace)\n  File \"<string>\", line 6, in <module>\n  File \"C:\\Users\\spshr\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\contextlib.py\", line 144, in __exit__\n    next(self.gen)\n  File \"<string>\", line 12, in timed_block\nNameError: name 'sys' is not defined. Did you forget to import 'sys'\n",
+            "actual_repr": "",
+            "expected_repr": ""
+          },
+          {
+            "id": "exception_path_still_prints",
+            "passed": false,
+            "error": "Traceback (most recent call last):\n  File \"<string>\", line 8, in timed_block\n  File \"<string>\", line 7, in <module>\nValueError: boom\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"C:\\Users\\spshr\\OneDrive\\Desktop\\MindAgent\\axon\\benchmark\\grading.py\", line 131, in _execute\n    exec(test.snippet, namespace)\n  File \"<string>\", line 6, in <module>\n  File \"C:\\Users\\spshr\\AppData\\Local\\Programs\\Python\\Python312\\Lib\\contextlib.py\", line 155, in __exit__\n    self.gen.throw(value)\n  File \"<string>\", line 12, in timed_block\nNameError: name 'sys' is not defined. Did you forget to import 'sys'\n",
+            "actual_repr": "",
+            "expected_repr": ""
+          }
+        ]
+      }
+    },
+    {
+      "task_id": "code-002",
+      "config_spec": "mesh/ollama/qwen2.5:1.5b/FAST",
+      "grading_mode": "code_tests",
+      "run_index": 1,
+      "quality_score": 1.0,
+      "quality_raw": 2.0,
+      "quality_max": 2.0,
+      "passed": true,
+      "tokens": 1127,
+      "cost_usd": 0.0001786,
+      "wall_time_ms": 12607.085466384888,
+      "status": "ok",
+      "error": "",
+      "details": {
+        "syntax_valid": true,
+        "tests": [
+          {
+            "id": "with_block_prints_ms",
+            "passed": true,
+            "error": "",
+            "actual_repr": "'work: 0.02ms'",
+            "expected_repr": "passed=True"
+          },
+          {
+            "id": "exception_path_still_prints",
+            "passed": true,
+            "error": "",
+            "actual_repr": "'exception occurred: boom\\nerr: 0.00ms'",
+            "expected_repr": "passed=True"
+          }
+        ]
+      }
+    },
+    {
+      "task_id": "code-002",
+      "config_spec": "mesh/ollama/qwen2.5:1.5b/STANDARD",
+      "grading_mode": "code_tests",
+      "run_index": 1,
+      "quality_score": 1.0,
+      "quality_raw": 2.0,
+      "quality_max": 2.0,
+      "passed": true,
+      "tokens": 1160,
+      "cost_usd": 0.0001852,
+      "wall_time_ms": 9330.531120300293,
+      "status": "ok",
+      "error": "",
+      "details": {
+        "syntax_valid": true,
+        "tests": [
+          {
+            "id": "with_block_prints_ms",
+            "passed": true,
+            "error": "",
+            "actual_repr": "'work: 0.01ms'",
+            "expected_repr": "passed=True"
+          },
+          {
+            "id": "exception_path_still_prints",
+            "passed": true,
+            "error": "",
+            "actual_repr": "'an error occurred: boom\\nerr: 0.00ms'",
+            "expected_repr": "passed=True"
+          }
+        ]
+      }
+    },
+    {
+      "task_id": "code-003",
+      "config_spec": "raw/ollama/qwen2.5:1.5b",
+      "grading_mode": "code_tests",
+      "run_index": 1,
+      "quality_score": 0.3333333333333333,
+      "quality_raw": 1.0,
+      "quality_max": 3.0,
+      "passed": false,
+      "tokens": 284,
+      "cost_usd": 4.31e-05,
+      "wall_time_ms": 9802.744900109246,
+      "status": "ok",
+      "error": "",
+      "details": {
+        "syntax_valid": true,
+        "tests": [
+          {
+            "id": "limit_enforced",
+            "passed": false,
+            "error": "Traceback (most recent call last):\n  File \"C:\\Users\\spshr\\OneDrive\\Desktop\\MindAgent\\axon\\benchmark\\grading.py\", line 131, in _execute\n    exec(test.snippet, namespace)\n  File \"<string>\", line 2, in <module>\n  File \"<string>\", line 14, in allow\nAttributeError: 'RateLimiter' object has no attribute 'per_seconds'\n",
+            "actual_repr": "",
+            "expected_repr": ""
+          },
+          {
+            "id": "window_resets",
+            "passed": false,
+            "error": "Traceback (most recent call last):\n  File \"C:\\Users\\spshr\\OneDrive\\Desktop\\MindAgent\\axon\\benchmark\\grading.py\", line 131, in _execute\n    exec(test.snippet, namespace)\n  File \"<string>\", line 3, in <module>\n  File \"<string>\", line 14, in allow\nAttributeError: 'RateLimiter' object has no attribute 'per_seconds'\n",
+            "actual_repr": "",
+            "expected_repr": ""
+          },
+          {
+            "id": "thread_safety",
+            "passed": true,
+            "error": "",
+            "actual_repr": "0",
+            "expected_repr": "passed=True"
+          }
+        ]
+      }
+    },
+    {
+      "task_id": "code-003",
+      "config_spec": "mesh/ollama/qwen2.5:1.5b/FAST",
+      "grading_mode": "code_tests",
+      "run_index": 1,
+      "quality_score": 0.6666666666666666,
+      "quality_raw": 2.0,
+      "quality_max": 3.0,
+      "passed": false,
+      "tokens": 1035,
+      "cost_usd": 0.0001629,
+      "wall_time_ms": 9633.385181427002,
+      "status": "ok",
+      "error": "",
+      "details": {
+        "syntax_valid": true,
+        "tests": [
+          {
+            "id": "limit_enforced",
+            "passed": true,
+            "error": "",
+            "actual_repr": "[True, True, True, False]",
+            "expected_repr": "passed=True"
+          },
+          {
+            "id": "window_resets",
+            "passed": false,
+            "error": "",
+            "actual_repr": "{'before': [True, True, False], 'after': False}",
+            "expected_repr": "passed=True"
+          },
+          {
+            "id": "thread_safety",
+            "passed": true,
+            "error": "",
+            "actual_repr": "20",
+            "expected_repr": "passed=True"
+          }
+        ]
+      }
+    },
+    {
+      "task_id": "code-003",
+      "config_spec": "mesh/ollama/qwen2.5:1.5b/STANDARD",
+      "grading_mode": "code_tests",
+      "run_index": 1,
+      "quality_score": 0.6666666666666666,
+      "quality_raw": 2.0,
+      "quality_max": 3.0,
+      "passed": false,
+      "tokens": 1178,
+      "cost_usd": 0.0001915,
+      "wall_time_ms": 15637.893199920654,
+      "status": "ok",
+      "error": "",
+      "details": {
+        "syntax_valid": true,
+        "tests": [
+          {
+            "id": "limit_enforced",
+            "passed": true,
+            "error": "",
+            "actual_repr": "[True, True, True, False]",
+            "expected_repr": "passed=True"
+          },
+          {
+            "id": "window_resets",
+            "passed": false,
+            "error": "",
+            "actual_repr": "{'before': [True, True, False], 'after': False}",
+            "expected_repr": "passed=True"
+          },
+          {
+            "id": "thread_safety",
+            "passed": true,
+            "error": "",
+            "actual_repr": "20",
+            "expected_repr": "passed=True"
+          }
+        ]
+      }
+    },
+    {
+      "task_id": "analysis-001",
+      "config_spec": "raw/ollama/qwen2.5:1.5b",
+      "grading_mode": "rubric",
+      "run_index": 1,
+      "quality_score": 1.0,
+      "quality_raw": 10.0,
+      "quality_max": 10.0,
+      "passed": true,
+      "tokens": 588,
+      "cost_usd": 0.0001106,
+      "wall_time_ms": 6685.22430001758,
+      "status": "ok",
+      "error": "",
+      "details": {
+        "breakdown": {
+          "covers_3_strategies": {
+            "score": 2,
+            "max": 2,
+            "reason": "Detected evidence for 5 distinct compared strategies."
+          },
+          "each_has_tradeoffs": {
+            "score": 2,
+            "max": 2,
+            "reason": "Tradeoff markers found."
+          },
+          "recommendation_justified": {
+            "score": 3,
+            "max": 3,
+            "reason": "Recommendation present=True; justification hits=2."
+          },
+          "production_concerns_raised": {
+            "score": 2,
+            "max": 2,
+            "reason": "Production concern hits=5."
+          },
+          "no_factual_errors": {
+            "score": 1,
+            "max": 1,
+            "reason": "Heuristic fallback cannot fully verify facts; assumed acceptable."
+          }
+        },
+        "used_model_judge": false
+      }
+    },
+    {
+      "task_id": "analysis-001",
+      "config_spec": "mesh/ollama/qwen2.5:1.5b/FAST",
+      "grading_mode": "rubric",
+      "run_index": 1,
+      "quality_score": 1.0,
+      "quality_raw": 10.0,
+      "quality_max": 10.0,
+      "passed": true,
+      "tokens": 1245,
+      "cost_usd": 0.000202,
+      "wall_time_ms": 30888.33975791931,
+      "status": "ok",
+      "error": "",
+      "details": {
+        "breakdown": {
+          "covers_3_strategies": {
+            "score": 2,
+            "max": 2,
+            "reason": "Detected evidence for 4 distinct compared strategies."
+          },
+          "each_has_tradeoffs": {
+            "score": 2,
+            "max": 2,
+            "reason": "Tradeoff markers found."
+          },
+          "recommendation_justified": {
+            "score": 3,
+            "max": 3,
+            "reason": "Recommendation present=True; justification hits=2."
+          },
+          "production_concerns_raised": {
+            "score": 2,
+            "max": 2,
+            "reason": "Production concern hits=4."
+          },
+          "no_factual_errors": {
+            "score": 1,
+            "max": 1,
+            "reason": "Heuristic fallback cannot fully verify facts; assumed acceptable."
+          }
+        },
+        "used_model_judge": false
+      }
+    },
+    {
+      "task_id": "analysis-001",
+      "config_spec": "mesh/ollama/qwen2.5:1.5b/STANDARD",
+      "grading_mode": "rubric",
+      "run_index": 1,
+      "quality_score": 1.0,
+      "quality_raw": 10.0,
+      "quality_max": 10.0,
+      "passed": true,
+      "tokens": 1245,
+      "cost_usd": 0.000202,
+      "wall_time_ms": 20358.478546142578,
+      "status": "ok",
+      "error": "",
+      "details": {
+        "breakdown": {
+          "covers_3_strategies": {
+            "score": 2,
+            "max": 2,
+            "reason": "Detected evidence for 4 distinct compared strategies."
+          },
+          "each_has_tradeoffs": {
+            "score": 2,
+            "max": 2,
+            "reason": "Tradeoff markers found."
+          },
+          "recommendation_justified": {
+            "score": 3,
+            "max": 3,
+            "reason": "Recommendation present=True; justification hits=2."
+          },
+          "production_concerns_raised": {
+            "score": 2,
+            "max": 2,
+            "reason": "Production concern hits=4."
+          },
+          "no_factual_errors": {
+            "score": 1,
+            "max": 1,
+            "reason": "Heuristic fallback cannot fully verify facts; assumed acceptable."
+          }
+        },
+        "used_model_judge": false
+      }
+    },
+    {
+      "task_id": "analysis-002",
+      "config_spec": "raw/ollama/qwen2.5:1.5b",
+      "grading_mode": "rubric",
+      "run_index": 1,
+      "quality_score": 0.8,
+      "quality_raw": 8.0,
+      "quality_max": 10.0,
+      "passed": false,
+      "tokens": 758,
+      "cost_usd": 0.0001439,
+      "wall_time_ms": 8485.48989999108,
+      "status": "ok",
+      "error": "",
+      "details": {
+        "breakdown": {
+          "covers_write_throughput": {
+            "score": 1,
+            "max": 2,
+            "reason": "Heuristic keyword hits: 1/2."
+          },
+          "covers_schema_flexibility": {
+            "score": 1,
+            "max": 2,
+            "reason": "Heuristic keyword hits: 1/2."
+          },
+          "covers_consistency_tradeoff": {
+            "score": 2,
+            "max": 2,
+            "reason": "Heuristic keyword hits: 2/2."
+          },
+          "specific_recommendation": {
+            "score": 2,
+            "max": 2,
+            "reason": "Explicit recommendation found."
+          },
+          "justified_for_iot_context": {
+            "score": 2,
+            "max": 2,
+            "reason": "IoT-specific hits=4."
+          }
+        },
+        "used_model_judge": false
+      }
+    },
+    {
+      "task_id": "analysis-002",
+      "config_spec": "mesh/ollama/qwen2.5:1.5b/FAST",
+      "grading_mode": "rubric",
+      "run_index": 1,
+      "quality_score": 0.5,
+      "quality_raw": 5.0,
+      "quality_max": 10.0,
+      "passed": false,
+      "tokens": 1271,
+      "cost_usd": 0.0002123,
+      "wall_time_ms": 39210.68811416626,
+      "status": "ok",
+      "error": "",
+      "details": {
+        "breakdown": {
+          "covers_write_throughput": {
+            "score": 1,
+            "max": 2,
+            "reason": "Heuristic keyword hits: 1/2."
+          },
+          "covers_schema_flexibility": {
+            "score": 0,
+            "max": 2,
+            "reason": "Heuristic keyword hits: 0/2."
+          },
+          "covers_consistency_tradeoff": {
+            "score": 2,
+            "max": 2,
+            "reason": "Heuristic keyword hits: 2/2."
+          },
+          "specific_recommendation": {
+            "score": 0,
+            "max": 2,
+            "reason": "No explicit recommendation found."
+          },
+          "justified_for_iot_context": {
+            "score": 2,
+            "max": 2,
+            "reason": "IoT-specific hits=5."
+          }
+        },
+        "used_model_judge": false
+      }
+    },
+    {
+      "task_id": "analysis-002",
+      "config_spec": "mesh/ollama/qwen2.5:1.5b/STANDARD",
+      "grading_mode": "rubric",
+      "run_index": 1,
+      "quality_score": 0.8,
+      "quality_raw": 8.0,
+      "quality_max": 10.0,
+      "passed": false,
+      "tokens": 1367,
+      "cost_usd": 0.0002315,
+      "wall_time_ms": 28553.800344467163,
+      "status": "ok",
+      "error": "",
+      "details": {
+        "breakdown": {
+          "covers_write_throughput": {
+            "score": 1,
+            "max": 2,
+            "reason": "Heuristic keyword hits: 1/2."
+          },
+          "covers_schema_flexibility": {
+            "score": 1,
+            "max": 2,
+            "reason": "Heuristic keyword hits: 1/2."
+          },
+          "covers_consistency_tradeoff": {
+            "score": 2,
+            "max": 2,
+            "reason": "Heuristic keyword hits: 2/2."
+          },
+          "specific_recommendation": {
+            "score": 2,
+            "max": 2,
+            "reason": "Explicit recommendation found."
+          },
+          "justified_for_iot_context": {
+            "score": 2,
+            "max": 2,
+            "reason": "IoT-specific hits=4."
+          }
+        },
+        "used_model_judge": false
+      }
+    }
+  ],
+  "aggregates": [
+    {
+      "task_id": "analysis-001",
+      "config_spec": "mesh/ollama/qwen2.5:1.5b/FAST",
+      "grading_mode": "rubric",
+      "runs": 1,
+      "quality_raw_mean": 10.0,
+      "quality_raw_std": 0.0,
+      "quality_max": 10.0,
+      "quality_score_mean": 1.0,
+      "quality_score_std": 0.0,
+      "pass_rate": 1.0,
+      "tokens_mean": 1245.0,
+      "cost_mean": 0.000202,
+      "wall_time_ms_mean": 30888.33975791931
+    },
+    {
+      "task_id": "analysis-001",
+      "config_spec": "mesh/ollama/qwen2.5:1.5b/STANDARD",
+      "grading_mode": "rubric",
+      "runs": 1,
+      "quality_raw_mean": 10.0,
+      "quality_raw_std": 0.0,
+      "quality_max": 10.0,
+      "quality_score_mean": 1.0,
+      "quality_score_std": 0.0,
+      "pass_rate": 1.0,
+      "tokens_mean": 1245.0,
+      "cost_mean": 0.000202,
+      "wall_time_ms_mean": 20358.478546142578
+    },
+    {
+      "task_id": "analysis-001",
+      "config_spec": "raw/ollama/qwen2.5:1.5b",
+      "grading_mode": "rubric",
+      "runs": 1,
+      "quality_raw_mean": 10.0,
+      "quality_raw_std": 0.0,
+      "quality_max": 10.0,
+      "quality_score_mean": 1.0,
+      "quality_score_std": 0.0,
+      "pass_rate": 1.0,
+      "tokens_mean": 588.0,
+      "cost_mean": 0.0001106,
+      "wall_time_ms_mean": 6685.22430001758
+    },
+    {
+      "task_id": "analysis-002",
+      "config_spec": "mesh/ollama/qwen2.5:1.5b/FAST",
+      "grading_mode": "rubric",
+      "runs": 1,
+      "quality_raw_mean": 5.0,
+      "quality_raw_std": 0.0,
+      "quality_max": 10.0,
+      "quality_score_mean": 0.5,
+      "quality_score_std": 0.0,
+      "pass_rate": 0.0,
+      "tokens_mean": 1271.0,
+      "cost_mean": 0.0002123,
+      "wall_time_ms_mean": 39210.68811416626
+    },
+    {
+      "task_id": "analysis-002",
+      "config_spec": "mesh/ollama/qwen2.5:1.5b/STANDARD",
+      "grading_mode": "rubric",
+      "runs": 1,
+      "quality_raw_mean": 8.0,
+      "quality_raw_std": 0.0,
+      "quality_max": 10.0,
+      "quality_score_mean": 0.8,
+      "quality_score_std": 0.0,
+      "pass_rate": 0.0,
+      "tokens_mean": 1367.0,
+      "cost_mean": 0.0002315,
+      "wall_time_ms_mean": 28553.800344467163
+    },
+    {
+      "task_id": "analysis-002",
+      "config_spec": "raw/ollama/qwen2.5:1.5b",
+      "grading_mode": "rubric",
+      "runs": 1,
+      "quality_raw_mean": 8.0,
+      "quality_raw_std": 0.0,
+      "quality_max": 10.0,
+      "quality_score_mean": 0.8,
+      "quality_score_std": 0.0,
+      "pass_rate": 0.0,
+      "tokens_mean": 758.0,
+      "cost_mean": 0.0001439,
+      "wall_time_ms_mean": 8485.48989999108
+    },
+    {
+      "task_id": "code-001",
+      "config_spec": "mesh/ollama/qwen2.5:1.5b/FAST",
+      "grading_mode": "code_tests",
+      "runs": 1,
+      "quality_raw_mean": 3.0,
+      "quality_raw_std": 0.0,
+      "quality_max": 4.0,
+      "quality_score_mean": 0.75,
+      "quality_score_std": 0.0,
+      "pass_rate": 0.0,
+      "tokens_mean": 997.0,
+      "cost_mean": 0.0001535,
+      "wall_time_ms_mean": 12167.478561401367
+    },
+    {
+      "task_id": "code-001",
+      "config_spec": "mesh/ollama/qwen2.5:1.5b/STANDARD",
+      "grading_mode": "code_tests",
+      "runs": 1,
+      "quality_raw_mean": 3.0,
+      "quality_raw_std": 0.0,
+      "quality_max": 4.0,
+      "quality_score_mean": 0.75,
+      "quality_score_std": 0.0,
+      "pass_rate": 0.0,
+      "tokens_mean": 997.0,
+      "cost_mean": 0.0001535,
+      "wall_time_ms_mean": 15329.140901565552
+    },
+    {
+      "task_id": "code-001",
+      "config_spec": "raw/ollama/qwen2.5:1.5b",
+      "grading_mode": "code_tests",
+      "runs": 1,
+      "quality_raw_mean": 4.0,
+      "quality_raw_std": 0.0,
+      "quality_max": 4.0,
+      "quality_score_mean": 1.0,
+      "quality_score_std": 0.0,
+      "pass_rate": 1.0,
+      "tokens_mean": 221.0,
+      "cost_mean": 2.87e-05,
+      "wall_time_ms_mean": 7693.848000140861
+    },
+    {
+      "task_id": "code-002",
+      "config_spec": "mesh/ollama/qwen2.5:1.5b/FAST",
+      "grading_mode": "code_tests",
+      "runs": 1,
+      "quality_raw_mean": 2.0,
+      "quality_raw_std": 0.0,
+      "quality_max": 2.0,
+      "quality_score_mean": 1.0,
+      "quality_score_std": 0.0,
+      "pass_rate": 1.0,
+      "tokens_mean": 1127.0,
+      "cost_mean": 0.0001786,
+      "wall_time_ms_mean": 12607.085466384888
+    },
+    {
+      "task_id": "code-002",
+      "config_spec": "mesh/ollama/qwen2.5:1.5b/STANDARD",
+      "grading_mode": "code_tests",
+      "runs": 1,
+      "quality_raw_mean": 2.0,
+      "quality_raw_std": 0.0,
+      "quality_max": 2.0,
+      "quality_score_mean": 1.0,
+      "quality_score_std": 0.0,
+      "pass_rate": 1.0,
+      "tokens_mean": 1160.0,
+      "cost_mean": 0.0001852,
+      "wall_time_ms_mean": 9330.531120300293
+    },
+    {
+      "task_id": "code-002",
+      "config_spec": "raw/ollama/qwen2.5:1.5b",
+      "grading_mode": "code_tests",
+      "runs": 1,
+      "quality_raw_mean": 0.0,
+      "quality_raw_std": 0.0,
+      "quality_max": 2.0,
+      "quality_score_mean": 0.0,
+      "quality_score_std": 0.0,
+      "pass_rate": 0.0,
+      "tokens_mean": 226.0,
+      "cost_mean": 3.15e-05,
+      "wall_time_ms_mean": 3919.4296000059694
+    },
+    {
+      "task_id": "code-003",
+      "config_spec": "mesh/ollama/qwen2.5:1.5b/FAST",
+      "grading_mode": "code_tests",
+      "runs": 1,
+      "quality_raw_mean": 2.0,
+      "quality_raw_std": 0.0,
+      "quality_max": 3.0,
+      "quality_score_mean": 0.6666666666666666,
+      "quality_score_std": 0.0,
+      "pass_rate": 0.0,
+      "tokens_mean": 1035.0,
+      "cost_mean": 0.0001629,
+      "wall_time_ms_mean": 9633.385181427002
+    },
+    {
+      "task_id": "code-003",
+      "config_spec": "mesh/ollama/qwen2.5:1.5b/STANDARD",
+      "grading_mode": "code_tests",
+      "runs": 1,
+      "quality_raw_mean": 2.0,
+      "quality_raw_std": 0.0,
+      "quality_max": 3.0,
+      "quality_score_mean": 0.6666666666666666,
+      "quality_score_std": 0.0,
+      "pass_rate": 0.0,
+      "tokens_mean": 1178.0,
+      "cost_mean": 0.0001915,
+      "wall_time_ms_mean": 15637.893199920654
+    },
+    {
+      "task_id": "code-003",
+      "config_spec": "raw/ollama/qwen2.5:1.5b",
+      "grading_mode": "code_tests",
+      "runs": 1,
+      "quality_raw_mean": 1.0,
+      "quality_raw_std": 0.0,
+      "quality_max": 3.0,
+      "quality_score_mean": 0.3333333333333333,
+      "quality_score_std": 0.0,
+      "pass_rate": 0.0,
+      "tokens_mean": 284.0,
+      "cost_mean": 4.31e-05,
+      "wall_time_ms_mean": 9802.744900109246
+    }
+  ],
+  "config_summaries": [
+    {
+      "config_spec": "mesh/ollama/qwen2.5:1.5b/FAST",
+      "task_count": 5,
+      "quality_mean": 0.7833333333333333,
+      "cost_mean": 0.00018186,
+      "tokens_mean": 1135.0,
+      "wall_time_ms_mean": 20901.395416259766
+    },
+    {
+      "config_spec": "mesh/ollama/qwen2.5:1.5b/STANDARD",
+      "task_count": 5,
+      "quality_mean": 0.8433333333333334,
+      "cost_mean": 0.00019274,
+      "tokens_mean": 1189.4,
+      "wall_time_ms_mean": 17841.968822479248
+    },
+    {
+      "config_spec": "raw/ollama/qwen2.5:1.5b",
+      "task_count": 5,
+      "quality_mean": 0.6266666666666667,
+      "cost_mean": 7.156e-05,
+      "tokens_mean": 415.4,
+      "wall_time_ms_mean": 7317.347340052947
+    }
+  ],
+  "claims": [
+    {
+      "claim": "Claim 1: axon(small model) >= raw large model quality",
+      "passed": true,
+      "detail": "mesh/ollama/qwen2.5:1.5b/STANDARD=0.843, raw/ollama/qwen2.5:1.5b=0.627"
+    },
+    {
+      "claim": "Claim 2: axon(FAST) > raw small model",
+      "passed": null,
+      "detail": "Missing data for raw small and/or mesh FAST configuration."
+    },
+    {
+      "claim": "Claim 3: axon(HIGH) > axon(FAST)",
+      "passed": null,
+      "detail": "Missing data for HIGH and/or FAST mesh configuration."
+    },
+    {
+      "claim": "Claim 4: Equivalent-quality mesh cost < raw large model cost",
+      "passed": false,
+      "detail": "Equivalent mesh=mesh/ollama/qwen2.5:1.5b/FAST (quality=0.783, cost=$0.000182) vs raw large=raw/ollama/qwen2.5:1.5b (quality=0.627, cost=$0.000072)"
+    }
+  ]
+}

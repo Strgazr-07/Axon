@@ -1,0 +1,142 @@
+﻿{
+  "run_results": [
+    {
+      "task_id": "code-001",
+      "config_spec": "raw/groq/llama-3.3-70b-versatile",
+      "grading_mode": "code_tests",
+      "run_index": 1,
+      "quality_score": 1.0,
+      "quality_raw": 4.0,
+      "quality_max": 4.0,
+      "passed": true,
+      "tokens": 280,
+      "cost_usd": 0.0001902,
+      "wall_time_ms": 1336.5549000445753,
+      "status": "ok",
+      "error": "",
+      "details": {
+        "syntax_valid": true,
+        "tests": [
+          {
+            "id": "basic_pairs",
+            "passed": true,
+            "error": "",
+            "actual_repr": "{(2, 3), (1, 4)}",
+            "expected_repr": "{(2, 3), (1, 4)}"
+          },
+          {
+            "id": "empty_input",
+            "passed": true,
+            "error": "",
+            "actual_repr": "set()",
+            "expected_repr": "set()"
+          },
+          {
+            "id": "dedupe",
+            "passed": true,
+            "error": "",
+            "actual_repr": "{(2, 2)}",
+            "expected_repr": "{(2, 2)}"
+          },
+          {
+            "id": "single_item",
+            "passed": true,
+            "error": "",
+            "actual_repr": "set()",
+            "expected_repr": "set()"
+          }
+        ]
+      }
+    },
+    {
+      "task_id": "code-001",
+      "config_spec": "mesh/groq/llama-3.3-70b-versatile/FAST",
+      "grading_mode": "code_tests",
+      "run_index": 1,
+      "quality_score": 0.0,
+      "quality_raw": 0.0,
+      "quality_max": 4.0,
+      "passed": false,
+      "tokens": 1754,
+      "cost_usd": 0.00121366,
+      "wall_time_ms": 7661.63969039917,
+      "status": "failed",
+      "error": "task-17903f: Accuracy verification failed: Executable grounding failed.",
+      "details": {
+        "generation_error": "task-17903f: Accuracy verification failed: Executable grounding failed."
+      }
+    }
+  ],
+  "aggregates": [
+    {
+      "task_id": "code-001",
+      "config_spec": "mesh/groq/llama-3.3-70b-versatile/FAST",
+      "grading_mode": "code_tests",
+      "runs": 1,
+      "quality_raw_mean": 0.0,
+      "quality_raw_std": 0.0,
+      "quality_max": 4.0,
+      "quality_score_mean": 0.0,
+      "quality_score_std": 0.0,
+      "pass_rate": 0.0,
+      "tokens_mean": 1754.0,
+      "cost_mean": 0.00121366,
+      "wall_time_ms_mean": 7661.63969039917
+    },
+    {
+      "task_id": "code-001",
+      "config_spec": "raw/groq/llama-3.3-70b-versatile",
+      "grading_mode": "code_tests",
+      "runs": 1,
+      "quality_raw_mean": 4.0,
+      "quality_raw_std": 0.0,
+      "quality_max": 4.0,
+      "quality_score_mean": 1.0,
+      "quality_score_std": 0.0,
+      "pass_rate": 1.0,
+      "tokens_mean": 280.0,
+      "cost_mean": 0.0001902,
+      "wall_time_ms_mean": 1336.5549000445753
+    }
+  ],
+  "config_summaries": [
+    {
+      "config_spec": "mesh/groq/llama-3.3-70b-versatile/FAST",
+      "task_count": 1,
+      "quality_mean": 0.0,
+      "cost_mean": 0.00121366,
+      "tokens_mean": 1754.0,
+      "wall_time_ms_mean": 7661.63969039917
+    },
+    {
+      "config_spec": "raw/groq/llama-3.3-70b-versatile",
+      "task_count": 1,
+      "quality_mean": 1.0,
+      "cost_mean": 0.0001902,
+      "tokens_mean": 280.0,
+      "wall_time_ms_mean": 1336.5549000445753
+    }
+  ],
+  "claims": [
+    {
+      "claim": "Claim 1: axon(small model) >= raw large model quality",
+      "passed": null,
+      "detail": "Missing data for STANDARD mesh and/or raw large configuration."
+    },
+    {
+      "claim": "Claim 2: axon(FAST) > raw small model",
+      "passed": false,
+      "detail": "mesh/groq/llama-3.3-70b-versatile/FAST=0.000, raw/groq/llama-3.3-70b-versatile=1.000"
+    },
+    {
+      "claim": "Claim 3: axon(HIGH) > axon(FAST)",
+      "passed": null,
+      "detail": "Missing data for HIGH and/or FAST mesh configuration."
+    },
+    {
+      "claim": "Claim 4: Equivalent-quality mesh cost < raw large model cost",
+      "passed": null,
+      "detail": "Missing data for raw large configuration."
+    }
+  ]
+}

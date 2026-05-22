@@ -1,0 +1,438 @@
+﻿{
+  "run_results": [
+    {
+      "task_id": "analysis-001",
+      "config_spec": "raw/ollama/qwen2.5:1.5b",
+      "grading_mode": "rubric",
+      "run_index": 1,
+      "quality_score": 1.0,
+      "quality_raw": 10.0,
+      "quality_max": 10.0,
+      "passed": true,
+      "tokens": 644,
+      "cost_usd": 0.0001218,
+      "cost_basis": "estimated_local_rate_card",
+      "wall_time_ms": 8722.775700036436,
+      "status": "ok",
+      "error": "",
+      "details": {
+        "breakdown": {
+          "covers_3_strategies": {
+            "score": 2,
+            "max": 2,
+            "reason": "Detected evidence for 5 distinct compared strategies."
+          },
+          "each_has_tradeoffs": {
+            "score": 2,
+            "max": 2,
+            "reason": "Tradeoff markers found."
+          },
+          "recommendation_justified": {
+            "score": 3,
+            "max": 3,
+            "reason": "Recommendation present=True; justification hits=2."
+          },
+          "production_concerns_raised": {
+            "score": 2,
+            "max": 2,
+            "reason": "Production concern hits=2."
+          },
+          "no_factual_errors": {
+            "score": 1,
+            "max": 1,
+            "reason": "Heuristic fallback cannot fully verify facts; assumed acceptable."
+          }
+        },
+        "used_model_judge": false
+      }
+    },
+    {
+      "task_id": "analysis-001",
+      "config_spec": "mesh/ollama/qwen2.5:1.5b/FAST",
+      "grading_mode": "rubric",
+      "run_index": 1,
+      "quality_score": 1.0,
+      "quality_raw": 10.0,
+      "quality_max": 10.0,
+      "passed": true,
+      "tokens": 2174,
+      "cost_usd": 0.0003663,
+      "cost_basis": "estimated_local_rate_card",
+      "wall_time_ms": 19390.92493057251,
+      "status": "ok",
+      "error": "",
+      "details": {
+        "breakdown": {
+          "covers_3_strategies": {
+            "score": 2,
+            "max": 2,
+            "reason": "Detected evidence for 3 distinct compared strategies."
+          },
+          "each_has_tradeoffs": {
+            "score": 2,
+            "max": 2,
+            "reason": "Tradeoff markers found."
+          },
+          "recommendation_justified": {
+            "score": 3,
+            "max": 3,
+            "reason": "Recommendation present=True; justification hits=3."
+          },
+          "production_concerns_raised": {
+            "score": 2,
+            "max": 2,
+            "reason": "Production concern hits=2."
+          },
+          "no_factual_errors": {
+            "score": 1,
+            "max": 1,
+            "reason": "Heuristic fallback cannot fully verify facts; assumed acceptable."
+          }
+        },
+        "used_model_judge": false
+      }
+    },
+    {
+      "task_id": "analysis-001",
+      "config_spec": "mesh/ollama/qwen2.5:1.5b/STANDARD",
+      "grading_mode": "rubric",
+      "run_index": 1,
+      "quality_score": 1.0,
+      "quality_raw": 10.0,
+      "quality_max": 10.0,
+      "passed": true,
+      "tokens": 2174,
+      "cost_usd": 0.0003663,
+      "cost_basis": "estimated_local_rate_card",
+      "wall_time_ms": 19451.130867004395,
+      "status": "ok",
+      "error": "",
+      "details": {
+        "breakdown": {
+          "covers_3_strategies": {
+            "score": 2,
+            "max": 2,
+            "reason": "Detected evidence for 3 distinct compared strategies."
+          },
+          "each_has_tradeoffs": {
+            "score": 2,
+            "max": 2,
+            "reason": "Tradeoff markers found."
+          },
+          "recommendation_justified": {
+            "score": 3,
+            "max": 3,
+            "reason": "Recommendation present=True; justification hits=3."
+          },
+          "production_concerns_raised": {
+            "score": 2,
+            "max": 2,
+            "reason": "Production concern hits=2."
+          },
+          "no_factual_errors": {
+            "score": 1,
+            "max": 1,
+            "reason": "Heuristic fallback cannot fully verify facts; assumed acceptable."
+          }
+        },
+        "used_model_judge": false
+      }
+    },
+    {
+      "task_id": "analysis-002",
+      "config_spec": "raw/ollama/qwen2.5:1.5b",
+      "grading_mode": "rubric",
+      "run_index": 1,
+      "quality_score": 0.7,
+      "quality_raw": 7.0,
+      "quality_max": 10.0,
+      "passed": false,
+      "tokens": 644,
+      "cost_usd": 0.0001211,
+      "cost_basis": "estimated_local_rate_card",
+      "wall_time_ms": 7255.080400034785,
+      "status": "ok",
+      "error": "",
+      "details": {
+        "breakdown": {
+          "covers_write_throughput": {
+            "score": 1,
+            "max": 2,
+            "reason": "Heuristic keyword hits: 1/2."
+          },
+          "covers_schema_flexibility": {
+            "score": 0,
+            "max": 2,
+            "reason": "Heuristic keyword hits: 0/2."
+          },
+          "covers_consistency_tradeoff": {
+            "score": 2,
+            "max": 2,
+            "reason": "Heuristic keyword hits: 2/2."
+          },
+          "specific_recommendation": {
+            "score": 2,
+            "max": 2,
+            "reason": "Explicit recommendation found."
+          },
+          "justified_for_iot_context": {
+            "score": 2,
+            "max": 2,
+            "reason": "IoT-specific hits=5."
+          }
+        },
+        "used_model_judge": false
+      }
+    },
+    {
+      "task_id": "analysis-002",
+      "config_spec": "mesh/ollama/qwen2.5:1.5b/FAST",
+      "grading_mode": "rubric",
+      "run_index": 1,
+      "quality_score": 1.0,
+      "quality_raw": 10.0,
+      "quality_max": 10.0,
+      "passed": true,
+      "tokens": 2214,
+      "cost_usd": 0.0003772,
+      "cost_basis": "estimated_local_rate_card",
+      "wall_time_ms": 19580.649852752686,
+      "status": "ok",
+      "error": "",
+      "details": {
+        "breakdown": {
+          "covers_write_throughput": {
+            "score": 2,
+            "max": 2,
+            "reason": "Heuristic keyword hits: 2/2."
+          },
+          "covers_schema_flexibility": {
+            "score": 2,
+            "max": 2,
+            "reason": "Heuristic keyword hits: 2/2."
+          },
+          "covers_consistency_tradeoff": {
+            "score": 2,
+            "max": 2,
+            "reason": "Heuristic keyword hits: 2/2."
+          },
+          "specific_recommendation": {
+            "score": 2,
+            "max": 2,
+            "reason": "Explicit recommendation found."
+          },
+          "justified_for_iot_context": {
+            "score": 2,
+            "max": 2,
+            "reason": "IoT-specific hits=7."
+          }
+        },
+        "used_model_judge": false
+      }
+    },
+    {
+      "task_id": "analysis-002",
+      "config_spec": "mesh/ollama/qwen2.5:1.5b/STANDARD",
+      "grading_mode": "rubric",
+      "run_index": 1,
+      "quality_score": 1.0,
+      "quality_raw": 10.0,
+      "quality_max": 10.0,
+      "passed": true,
+      "tokens": 2214,
+      "cost_usd": 0.0003772,
+      "cost_basis": "estimated_local_rate_card",
+      "wall_time_ms": 19606.473445892334,
+      "status": "ok",
+      "error": "",
+      "details": {
+        "breakdown": {
+          "covers_write_throughput": {
+            "score": 2,
+            "max": 2,
+            "reason": "Heuristic keyword hits: 2/2."
+          },
+          "covers_schema_flexibility": {
+            "score": 2,
+            "max": 2,
+            "reason": "Heuristic keyword hits: 2/2."
+          },
+          "covers_consistency_tradeoff": {
+            "score": 2,
+            "max": 2,
+            "reason": "Heuristic keyword hits: 2/2."
+          },
+          "specific_recommendation": {
+            "score": 2,
+            "max": 2,
+            "reason": "Explicit recommendation found."
+          },
+          "justified_for_iot_context": {
+            "score": 2,
+            "max": 2,
+            "reason": "IoT-specific hits=7."
+          }
+        },
+        "used_model_judge": false
+      }
+    }
+  ],
+  "aggregates": [
+    {
+      "task_id": "analysis-001",
+      "config_spec": "mesh/ollama/qwen2.5:1.5b/FAST",
+      "grading_mode": "rubric",
+      "runs": 1,
+      "quality_raw_mean": 10.0,
+      "quality_raw_std": 0.0,
+      "quality_max": 10.0,
+      "quality_score_mean": 1.0,
+      "quality_score_std": 0.0,
+      "pass_rate": 1.0,
+      "tokens_mean": 2174.0,
+      "cost_mean": 0.0003663,
+      "cost_total_usd": 0.0003663,
+      "cost_basis": "estimated_local_rate_card",
+      "wall_time_ms_mean": 19390.92493057251
+    },
+    {
+      "task_id": "analysis-001",
+      "config_spec": "mesh/ollama/qwen2.5:1.5b/STANDARD",
+      "grading_mode": "rubric",
+      "runs": 1,
+      "quality_raw_mean": 10.0,
+      "quality_raw_std": 0.0,
+      "quality_max": 10.0,
+      "quality_score_mean": 1.0,
+      "quality_score_std": 0.0,
+      "pass_rate": 1.0,
+      "tokens_mean": 2174.0,
+      "cost_mean": 0.0003663,
+      "cost_total_usd": 0.0003663,
+      "cost_basis": "estimated_local_rate_card",
+      "wall_time_ms_mean": 19451.130867004395
+    },
+    {
+      "task_id": "analysis-001",
+      "config_spec": "raw/ollama/qwen2.5:1.5b",
+      "grading_mode": "rubric",
+      "runs": 1,
+      "quality_raw_mean": 10.0,
+      "quality_raw_std": 0.0,
+      "quality_max": 10.0,
+      "quality_score_mean": 1.0,
+      "quality_score_std": 0.0,
+      "pass_rate": 1.0,
+      "tokens_mean": 644.0,
+      "cost_mean": 0.0001218,
+      "cost_total_usd": 0.0001218,
+      "cost_basis": "estimated_local_rate_card",
+      "wall_time_ms_mean": 8722.775700036436
+    },
+    {
+      "task_id": "analysis-002",
+      "config_spec": "mesh/ollama/qwen2.5:1.5b/FAST",
+      "grading_mode": "rubric",
+      "runs": 1,
+      "quality_raw_mean": 10.0,
+      "quality_raw_std": 0.0,
+      "quality_max": 10.0,
+      "quality_score_mean": 1.0,
+      "quality_score_std": 0.0,
+      "pass_rate": 1.0,
+      "tokens_mean": 2214.0,
+      "cost_mean": 0.0003772,
+      "cost_total_usd": 0.0003772,
+      "cost_basis": "estimated_local_rate_card",
+      "wall_time_ms_mean": 19580.649852752686
+    },
+    {
+      "task_id": "analysis-002",
+      "config_spec": "mesh/ollama/qwen2.5:1.5b/STANDARD",
+      "grading_mode": "rubric",
+      "runs": 1,
+      "quality_raw_mean": 10.0,
+      "quality_raw_std": 0.0,
+      "quality_max": 10.0,
+      "quality_score_mean": 1.0,
+      "quality_score_std": 0.0,
+      "pass_rate": 1.0,
+      "tokens_mean": 2214.0,
+      "cost_mean": 0.0003772,
+      "cost_total_usd": 0.0003772,
+      "cost_basis": "estimated_local_rate_card",
+      "wall_time_ms_mean": 19606.473445892334
+    },
+    {
+      "task_id": "analysis-002",
+      "config_spec": "raw/ollama/qwen2.5:1.5b",
+      "grading_mode": "rubric",
+      "runs": 1,
+      "quality_raw_mean": 7.0,
+      "quality_raw_std": 0.0,
+      "quality_max": 10.0,
+      "quality_score_mean": 0.7,
+      "quality_score_std": 0.0,
+      "pass_rate": 0.0,
+      "tokens_mean": 644.0,
+      "cost_mean": 0.0001211,
+      "cost_total_usd": 0.0001211,
+      "cost_basis": "estimated_local_rate_card",
+      "wall_time_ms_mean": 7255.080400034785
+    }
+  ],
+  "config_summaries": [
+    {
+      "config_spec": "mesh/ollama/qwen2.5:1.5b/FAST",
+      "task_count": 2,
+      "quality_mean": 1.0,
+      "cost_mean": 0.00037175,
+      "cost_total_usd": 0.0007435,
+      "cost_basis": "estimated_local_rate_card",
+      "tokens_mean": 2194.0,
+      "wall_time_ms_mean": 19485.787391662598
+    },
+    {
+      "config_spec": "mesh/ollama/qwen2.5:1.5b/STANDARD",
+      "task_count": 2,
+      "quality_mean": 1.0,
+      "cost_mean": 0.00037175,
+      "cost_total_usd": 0.0007435,
+      "cost_basis": "estimated_local_rate_card",
+      "tokens_mean": 2194.0,
+      "wall_time_ms_mean": 19528.802156448364
+    },
+    {
+      "config_spec": "raw/ollama/qwen2.5:1.5b",
+      "task_count": 2,
+      "quality_mean": 0.85,
+      "cost_mean": 0.00012145,
+      "cost_total_usd": 0.0002429,
+      "cost_basis": "estimated_local_rate_card",
+      "tokens_mean": 644.0,
+      "wall_time_ms_mean": 7988.928050035611
+    }
+  ],
+  "claims": [
+    {
+      "claim": "Claim 1: axon(small model) >= raw large model quality",
+      "passed": true,
+      "detail": "mesh/ollama/qwen2.5:1.5b/STANDARD=1.000, raw/ollama/qwen2.5:1.5b=0.850"
+    },
+    {
+      "claim": "Claim 2: axon(FAST) > raw small model",
+      "passed": null,
+      "detail": "Missing data for raw small and/or mesh FAST configuration."
+    },
+    {
+      "claim": "Claim 3: axon(HIGH) > axon(FAST)",
+      "passed": null,
+      "detail": "Missing data for HIGH and/or FAST mesh configuration."
+    },
+    {
+      "claim": "Claim 4: Equivalent-quality mesh cost < raw large model cost",
+      "passed": false,
+      "detail": "Equivalent mesh=mesh/ollama/qwen2.5:1.5b/FAST (quality=1.000, cost=$0.000372) vs raw large=raw/ollama/qwen2.5:1.5b (quality=0.850, cost=$0.000121)"
+    }
+  ]
+}

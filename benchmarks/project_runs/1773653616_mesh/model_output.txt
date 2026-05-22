@@ -1,0 +1,26 @@
+from dataclasses import field
+
+import datetime
+import os
+from typing import List, Optional
+
+from .models import Task
+
+def load_tasks(path: str) -> list[Task]:
+    if not os.path.exists(path):
+        return []
+    with open(path, "r") as file:
+        tasks = [Task.from_dict(task_data) for task_data in file.readlines()]
+    return tasks
+
+def save_tasks(path: str, tasks: List[Task]) -> None:
+    path_dirname = os.path.dirname(path)
+    if not os.path.exists(path_dirname):
+        os.makedirs(path_dirname)
+
+    with open(path, "w") as file:
+        for task in tasks:
+            json_task_data = task.to_dict()
+            file.write(json.dumps(json_task_data) + "\n")
+
+# END FILE
